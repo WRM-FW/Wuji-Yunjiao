@@ -1,5 +1,12 @@
 # 吴记云饺 - 河南信息科技学院三楼移动端订餐网站
 
+<p align="center">
+  <a href="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E"><img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=222" alt="Vanilla JavaScript"></a>
+  <a href="https://img.shields.io/badge/Backend-Supabase-3FCF8E"><img src="https://img.shields.io/badge/Backend-Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase"></a>
+  <a href="https://img.shields.io/badge/Security-PostgreSQL%20RLS-4169E1"><img src="https://img.shields.io/badge/Security-PostgreSQL%20RLS-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL RLS"></a>
+  <a href="https://img.shields.io/badge/Hosting-GitHub%20Pages-222"><img src="https://img.shields.io/badge/Hosting-GitHub%20Pages-222?logo=githubpages&logoColor=white" alt="GitHub Pages"></a>
+</p>
+
 专为**河南信息科技学院三楼**校内档口「吴记云饺」定制研发的高效移动端纯前端订餐系统。系统全面贯彻**纯前端架构**，无任何后端与商家后台依赖，针对学生下课订餐与微信群截图核验场景进行了针对性优化。
 
 ---
